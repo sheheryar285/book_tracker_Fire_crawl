@@ -1,0 +1,16 @@
+[project]
+name = "firecrawl-book-tracker"
+version = "0.1.0"
+description = "Price report on books scraped from books.toscrape.com"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
